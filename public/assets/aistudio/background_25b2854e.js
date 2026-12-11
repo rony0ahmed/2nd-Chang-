@@ -4390,12 +4390,12 @@ async function stepSetup2faAuthenticator(ctx) {
     for (let devTry = 0; devTry < 3; devTry++) {
       const devInput = await waitForElement(ctx.tabId, deviceInputSel, 2000);
       if (devInput) {
-        await fillInput(ctx.tabId, `${devInput}, ${combinedDeviceSel}`, "SEXY HASAN", {
+        await fillInput(ctx.tabId, `${devInput}, ${combinedDeviceSel}`, "ZN META TOOLS", {
           verifyDelayMs: META_FAST.verifyDelayMs,
           maxFillAttempts: 3,
         });
         await waitTick(META_FAST.inputSettle);
-        sendLog('Filled device name "SEXY HASAN" on Connect device screen.');
+        sendLog('Filled device name "ZN META TOOLS" on Connect device screen.');
       }
 
       const devNext = await waitForElement(
